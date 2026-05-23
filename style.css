@@ -1,0 +1,299 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF8E7;
+}
+
+
+
+#bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 85px;
+    background: linear-gradient(to right, #fff5b1, #fbef6ac6, #bffa1e65);
+    padding: 0 80px;
+    box-shadow: 0px 2px 6px rgb(224, 222, 222);
+}
+
+#navRight {
+    display: flex;
+    gap: 40px;
+    /* gap between ul , i and i */
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+li {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+li:hover {
+    transform: scale(1.1);
+}
+
+
+.active a {
+    color: rgb(254, 67, 4);
+}
+
+#taste {
+    font-family: "Pacifico", cursive;
+    font-size: 24px;
+    color: rgb(254, 96, 4);
+    white-space: nowrap;
+    /* force the text to stay on one line */
+}
+
+#taste:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+
+.fa-bowl-rice {
+    font-size: 28px;
+    cursor: pointer;
+    padding-left: 110px;
+    color: black;
+}
+
+
+#home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin: 120px 50px;
+}
+
+
+#monhinga {
+    width: 480px;
+    height: auto;
+    border-radius: 50%;
+    animation: slideRight 1.3s ease forwards;
+    /* ease → starts slow, fast in middle, slow at end (smooth effect)
+forwards → keep the final position (don’t go back) */
+}
+
+@keyframes slideRight {
+    from {
+        /* from right */
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#monhinga:hover {
+    cursor: pointer;
+}
+
+#text {
+    width: 470px;
+    animation: fromTop 1s ease forwards;
+}
+
+@keyframes fromTop {
+    from {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+h1 {
+    font-size: 45px;
+    line-height: 58px;
+}
+
+#true {
+    display: block;
+    color: rgb(248, 147, 6);
+}
+
+#meet {
+    margin-top: 26px;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 38px;
+    margin-bottom: 24px;
+}
+
+#explore {
+    font-size: 17px;
+    padding: 12px 35px;
+    border: none;
+    background-color: rgb(248, 131, 63);
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+
+}
+
+.fa-bars {
+    font-size: 26px;
+    display: none;
+    /* dont take space */
+    cursor: pointer;
+}
+
+
+@media (max-width:1125px) {
+
+    ul {
+        display: none;
+    }
+
+    .fa-bars {
+        display: block;
+        font-size: 30px;
+    }
+
+    #taste {
+        font-size: 26px;
+    }
+
+
+    #home {
+        flex-direction: column;
+    }
+
+    #monhinga {
+        order: 1;
+        width: 420px;
+    }
+
+    #text {
+        order: 2;
+        width: 435px;
+        padding: 0px 10px;
+    }
+
+    #bar {
+        padding: 0 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+
+}
+
+#foodpage {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 70px 70px;
+}
+
+
+#discover {
+    font-size: 33px;
+    font-weight: bold;
+    text-align: center;
+    color: rgba(31, 30, 30, 0.784);
+    margin-bottom: 10px;
+}
+
+#mandalay {
+    color: rgb(253, 93, 0);
+}
+
+#soup ,#rice {
+    width: 30px;
+    padding-right: 5px;
+}
+#dessert {
+    width: 37px;
+    padding-right: 10px;
+}
+
+#noodles, #mainDishes, #snacks {
+    margin-top: 40px;
+}
+
+#noodles h3 ,#mainDishes h3 ,#snacks h3 {
+    margin-bottom: 25px;
+    font-size: 27px;
+    color: rgb(245, 91, 40);
+    margin-left: 70px;
+}
+
+#noodles #def ,#mainDishes #def ,#snacks #def {
+    font-size: 20px;
+    line-height: 35px;
+    color: rgba(31, 30, 30, 0.848);
+    margin-left: 70px;
+    margin-right: 70px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+
+
+}
+
+.card {
+    box-shadow: 3px 2px 5px rgb(194, 192, 192);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.card img {
+    width: 270px;
+    height: 270px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+.card h4 {
+    font-size: 18px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.card .ingredient {
+    font-size: 16px;
+    text-align: center;
+    color: rgba(31, 30, 30, 0.897);
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
